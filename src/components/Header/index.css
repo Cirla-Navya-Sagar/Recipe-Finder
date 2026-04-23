@@ -23,6 +23,12 @@
     gap: 20px;
     align-items: center;
     font-size: 20px;
+    list-style-type: none;
+}
+
+.link{
+    text-decoration: none;
+    color: #003049;
 }
 
 .icon-section button{

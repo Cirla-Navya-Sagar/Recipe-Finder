@@ -16,3 +16,23 @@
     border-top-right-radius: 10px;
 }
 
+.fav{
+    color: black;
+}
+
+.fav-active{
+    background-color: red;
+    height: 30px;
+}
+
+.item-name-cont{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 40px 0px 10px;
+}
+
+.item-name-cont button{
+    background-color: #ffffff;
+    border-style: none;
+}

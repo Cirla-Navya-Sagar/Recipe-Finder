@@ -6,7 +6,7 @@ import './index.css'
 const Home=()=>{
 
     const [itemsList,setItemsList] = useState([]);
-    const [searchList,setSearchList] = useState([]);
+    const [searchName,setSearchName] = useState("");
 
     useEffect(()=>{
         const getItemsList=async()=>{
@@ -52,6 +52,12 @@ const Home=()=>{
         const fetchedData = await response.json()
         setItemsList(fetchedData.meals)
     }
+
+    const onChangeSearchName=(event)=>{
+        setSearchName(event.target.value);
+    }
+
+    const listOfSearchItem=itemsList.filter((eachItem)=>eachItem.strMeal.toLowerCase().includes(searchName.toLowerCase()))
     
     return (
         <div>
@@ -59,7 +65,7 @@ const Home=()=>{
             <div className='search-section'>
                 <h1>Recipe Finder</h1>
                 <div className='search-cont'>
-                    <input type="search" placeholder='Search recipes by name...'/>
+                    <input type="search" placeholder='Search recipes by name...' value={searchName} onChange={onChangeSearchName}/>
                     <button onClick={onClickSupriceMe}>Suprise Me</button>
                 </div>
                 <div className='item-section'>
@@ -78,7 +84,7 @@ const Home=()=>{
                     <button>Japanese</button>
                 </div>
                 <div className="items-cont">
-                    {itemsList.map((item)=><Items key={item.idMeal} itemDetails={item}/>)}
+                    {listOfSearchItem.map((item)=><Items key={item.idMeal} itemDetails={item}/>)}
                 </div>
             </div>
         </div>
