@@ -1,0 +1,18 @@
+.item-container{
+    height: 300px;
+    border-style: none;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+.item-container h3{
+    margin-left: 15px;
+}
+
+.food-image{
+    height: 80%;
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+

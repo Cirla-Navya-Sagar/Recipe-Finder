@@ -1,0 +1,35 @@
+.main-cont{
+    display: flex;
+    justify-content: space-around;
+    background-color: bisque;
+    padding: 20px;
+    height: 60px;
+    color: #003049;
+}
+
+.logo-section{
+    display: flex;
+    align-items: center;
+    gap:5px;
+}
+.logo-section img{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+}
+
+.nav-section{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    font-size: 20px;
+}
+
+.icon-section button{
+    background-color: #ffffff;
+    padding: 8px;
+    width: 80px;
+    border-radius: 5px;
+    border-width: 1px;
+    border-color: #540b0e;
+}
